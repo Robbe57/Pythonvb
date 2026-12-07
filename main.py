@@ -1,9 +1,6 @@
 
 print(f"{12+3}")
-print(f"{12-3}")
-print(f"{12*3}")
-print(f"{12/3}")
-print(f"{12//3}")
+
 print(f"{12%3}")
 naam = str(input("goedemorgen, wie ben jij? "))
 print(f"goedemorgen {naam}")
@@ -29,3 +26,7 @@ print(f"{get01+get02}")
 print(f"{get01-get02}")
 print(f"{get01*get02}")
 print(f"{get01/get02}")
+je_moeder = str(input("hoe noem je je moeder?"))
+if je_moeder == "plopkoek": print("ploperdeploperdeplop")
+else:
+    print("dat is dus hoe jij je moeder noemt")

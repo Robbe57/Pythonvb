@@ -1,0 +1,38 @@
+
+
+cijfer = int(input("geef mij een cijfer"))
+if cijfer  >= 5.5: print("je hebt een voldoende")
+else:
+    print("je hebt een onvoldoende")
+leeftijd = int(input("enter je leeftijd "))
+if leeftijd <= 13: print("school is leuk")
+elif 13 < leeftijd <= 18: print("school is vervelend")
+else:    print("je kan drinken!")
+groter = int(input("enter een getal "))
+kleiner = int(input("enter nog een getal "))
+if groter >= kleiner: print("je bent een goede klant")
+elif groter <= kleiner: print("marco")
+else: print("je zal wel geatomatiseerd worden")
+nul = int(input("enter een getal "))
+if nul > 0 : print("lekker bezig jonge")
+elif nul < 0 : print("niet zo depressief nou")
+else: print("je bent een goede nul")
+import calendar
+jaar = int(input("enter een jaar om te kijken of het een schrikkeljaar is "))
+if (calendar.isleap(jaar)) == True :print ("boe! het is een schrikkeljaar")
+else : print("het is geen schrikkeljaar")
+prijs = int(input("enter een prijs "))
+lid = str(input("welkom bij de club, ben je lid"))
+if lid =="ja" : print(f"omdat je lid bent kost het maar{prijs*0.9}")
+else : print(f"omdat je geen lid bent kost het{prijs}")
+legaal = str(input(" heb je een echt id?"))
+lele = int (input("wat is je leeftijd "))
+if legaal == "ja" and lele >= 18: print("je mag leeftijdsgebonden producten kopen")
+else: print("je mag geen leeftijdsgebonden producten kopen")
+#er worden 2 lijnen geprint omdat de eerste if voor alle cijfers groter dan 5,5 zijn dus die stopt niet als de 2e if ook triggert
+#print staat niet in de statement, het staat op de volgende pagina!
+gewicht = int(input("wat is jouw gewicht"))
+lengte = int(input("wat is jouw lengte in meters"))
+if( gewicht / lengte**2) > 30: print("blblblblblblblbl")
+elif (gewicht / lengte**2) > 20: print("lekker bezig, je leeft!")
+elif (gewicht / lengte**2) > 10: print("iemand gaat dood morgen, ik ben het niet")
